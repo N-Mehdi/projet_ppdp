@@ -1,0 +1,9 @@
+ipympl
+matplotlib
+notebook
+pandas
+tqdm
+seaborn
+numpy
+scipy
+scikit-learn
